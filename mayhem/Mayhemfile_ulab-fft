@@ -1,0 +1,9 @@
+project: savantenvs/micropython-ulab
+target: ulab-fft
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ulab-fft/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/ulab-fft
+    libfuzzer: true
+    timeout: 10

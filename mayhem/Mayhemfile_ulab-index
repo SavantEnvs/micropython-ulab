@@ -1,0 +1,9 @@
+project: savantenvs/micropython-ulab
+target: ulab-index
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ulab-index/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/ulab-index
+    libfuzzer: true
+    timeout: 10

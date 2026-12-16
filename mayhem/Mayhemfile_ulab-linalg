@@ -1,0 +1,9 @@
+project: savantenvs/micropython-ulab
+target: ulab-linalg
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ulab-linalg/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/ulab-linalg
+    libfuzzer: true
+    timeout: 10

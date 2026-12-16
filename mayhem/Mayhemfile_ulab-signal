@@ -1,0 +1,9 @@
+project: savantenvs/micropython-ulab
+target: ulab-signal
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ulab-signal/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/ulab-signal
+    libfuzzer: true
+    timeout: 10
