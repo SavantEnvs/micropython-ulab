@@ -1,0 +1,9 @@
+project: savantenvs/micropython-ulab
+target: ulab-load
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ulab-load/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/bin/ulab-load
+    libfuzzer: true
+    timeout: 10
